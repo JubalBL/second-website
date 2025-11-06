@@ -1,0 +1,41 @@
+body{
+	background-color: lightblue;
+	background-image: url('img/doghousebg.jpg');
+}
+div#wrapper{
+	width:80%;
+	border: 2px solid green;
+	margin: 20px;
+}
+/*Header Starts Here*/
+.logo{
+	float:right;
+}
+.dogPic{
+	float: left;
+	margin-right: 60px;
+}
+header{
+	background-color: lightgreen;
+	text-align: center;
+	height: 140px;
+}
+h1{
+	color: red;
+}
+/*Header finish*/
+
+/*Navigation*/
+nav{
+	background-color: grey;
+	float: left;
+	margin-right: 40px;
+}
+main{
+	background-image: ;
+}
+footer{
+	background-color: lightyellow;
+	text-align: center;
+	height:80px
+}
